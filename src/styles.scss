@@ -1,1 +1,13 @@
 /* You can add global styles to this file, and also import other style files */
+
+body{
+  margin: 0;
+  padding: 0;
+}
+/* Asegurar que el botón de WhatsApp esté siempre visible */
+app-whatsapp-button {
+  position: fixed !important;
+  z-index: 9999 !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}

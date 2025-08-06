@@ -1,0 +1,1372 @@
+<!-- Hero Section -->
+<section id="inicio">
+  <div>
+    <div>
+      <h1>Transformando Ideas en Experiencias Digitales</h1>
+      <p>
+        ¿Primera vez creando tu página web? ¿O ya tienes una que necesita mantenimiento?
+        <strong>Transformo ideas en experiencias digitales</strong> y <strong>revitalizo sitios existentes</strong> para
+        que tu negocio brille en internet.
+      </p>
+      <div>
+        <a href="#contacto">Iniciar Proyecto</a>
+        <a href="#servicios">Ver Servicios</a>
+      </div>
+    </div>
+
+    <div>
+      <div>
+        <div>
+          <h3>¿Cómo te gustaría ver la información?</h3>
+          <p>Selecciona la opción que mejor se adapte a ti para obtener la información más
+            relevante desde el inicio.</p>
+        </div>
+
+        <div>
+          <div (click)="toggleTechMenu('technical')" [class.active]="activeMenu === 'technical'">
+            <div class="selection-icon-container">
+              <svg class="selection-icon tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <polyline points="16 18 22 12 16 6"/>
+                <polyline points="8 6 2 12 8 18"/>
+                <circle cx="12" cy="12" r="2" fill="currentColor"/>
+              </svg>
+            </div>
+            <div>
+              <h4>Desarrollador Técnico</h4>
+              <p>¿Ya tienes conocimientos técnicos? Selecciona esta opción para ver detalles
+                de stack, arquitectura y tecnologías.</p>
+              <div>Ver stack tecnológico y arquitectura</div>
+            </div>
+          </div>
+
+          <div (click)="toggleTechMenu('business')" [class.active]="activeMenu === 'business'">
+            <div class="selection-icon-container">
+              <svg class="selection-icon business-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path d="M3 3v18h18"/>
+                <path d="M7 16l4-4 4 4 6-6"/>
+                <circle cx="11" cy="12" r="1" fill="currentColor"/>
+                <circle cx="15" cy="8" r="1" fill="currentColor"/>
+                <circle cx="21" cy="6" r="1" fill="currentColor"/>
+              </svg>
+            </div>
+            <div>
+              <h4>Empresario</h4>
+              <p>¿No tienes conocimientos técnicos y solo quieres resultados? Selecciona esta
+                opción para ver soluciones y beneficios empresariales.</p>
+              <div>Ver soluciones y beneficios empresariales</div>
+            </div>
+          </div>
+        </div>
+
+        <div [class.active]="activeMenu">
+          <div [class.changed]="activeMenu">↓</div>
+          <p *ngIf="!activeMenu">Desliza hacia abajo para ver más información</p>
+          <p *ngIf="activeMenu === 'technical'">Información técnica detallada disponible abajo</p>
+          <p *ngIf="activeMenu === 'business'">Soluciones empresariales disponibles abajo</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Sección Técnica -->
+<section id="tecnico" class="dark-section tech-section" *ngIf="activeMenu === 'technical'">
+  <div class="section-container">
+    <div class="section-header">
+      <div class="tech-header-icon">
+        <svg class="tech-header-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+          <polyline points="16 18 22 12 16 6"/>
+          <polyline points="8 6 2 12 8 18"/>
+          <line x1="12" y1="8" x2="12" y2="16"/>
+        </svg>
+      </div>
+      <span class="section-header-title">Stack Tecnológico Profesional</span>
+    </div>
+
+    <div>
+      <div>
+        <h2 class="main-title">
+          <span class="tech-main-icon">
+            <svg class="tech-title-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+              <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+              <line x1="8" y1="21" x2="16" y2="21"/>
+              <line x1="12" y1="17" x2="12" y2="21"/>
+              <path d="M7 11l3 3 6-6"/>
+            </svg>
+          </span>
+          Stack Tecnológico Profesional
+        </h2>
+        <p class="main-subtitle">
+          Arquitectura digital de vanguardia que transforma ideas en experiencias web extraordinarias y perdurables
+        </p>
+      </div>
+
+      <div class="content-sections">
+        <!-- Stack Básico -->
+        <div class="content-card tech-card">
+          <div>
+            <div class="section-title-container">
+              <span class="tech-section-icon">
+                <svg class="tech-section-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                  <circle cx="12" cy="12" r="10"/>
+                  <circle cx="12" cy="12" r="6"/>
+                  <circle cx="12" cy="12" r="2"/>
+                </svg>
+              </span>
+              <h3 class="section-title">Stack Básico para Proyectos Web Pequeños</h3>
+            </div>
+            <p class="section-description">Stack básico para la elaboración de páginas web, landing pages y menús para
+              restaurantes. Estas tecnologías son ideales para proyectos pequeños y rápidos, sin tantos requerimientos
+              técnicos.</p>
+          </div>
+          <div class="card-grid">
+            <div class="interactive-card tech-card-item">
+              <div class="tech-card-icon-container">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5 Logo" class="tech-card-logo html-logo">
+              </div>
+              <h3 class="card-title">HTML5</h3>
+              <p class="card-description">Estructura semántica, accesibilidad WCAG 2.1EO optimizado para páginas web profesionales</p>
+              <div class="card-tags">
+                <span class="tag">Landing Pages</span>
+                <span class="tag">Menús Digitales</span>
+                <span class="tag">Sitios Informativos</span>
+              </div>
+            </div>
+            <div class="interactive-card tech-card-item">
+              <div class="tech-card-icon-container">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3 Logo" class="tech-card-logo css-logo">
+              </div>
+              <h3 class="card-title">CSS3</h3>
+              <p class="card-description">Diseños responsivos, animaciones fluidas y estilos modernos para experiencias visuales atractivas</p>
+              <div class="card-tags">
+                <span class="tag">Diseño Responsivo</span>
+                <span class="tag">Animaciones CSS</span>
+                <span class="tag">Interfaces Modernas</span>
+              </div>
+            </div>
+            <div class="interactive-card tech-card-item">
+              <div class="tech-card-icon-container">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript Logo" class="tech-card-logo js-logo">
+              </div>
+              <h3 class="card-title">JavaScript ES6+</h3>
+              <p class="card-description">Interactividad, validaciones de formularios y dinamismo para crear experiencias web interactivas</p>
+              <div class="card-tags">
+                <span class="tag">Formularios Dinámicos</span>
+                <span class="tag">Validaciones</span>
+                <span class="tag">Interactividad</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stack Avanzado -->
+        <div class="content-card tech-card">
+          <div>
+            <div class="section-title-container">
+              <span class="tech-section-icon">
+                <svg class="tech-section-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                  <path d="M2 2l20 20"/>
+                  <path d="M8.5 16.5l5.5-5.5 5.5 5.5"/>
+                  <path d="M17.5 7.5l-5.5 5.5-5.5-5.5"/>
+                </svg>
+              </span>
+              <h3 class="section-title">Stack Avanzado para Productos Complejos</h3>
+            </div>
+            <p class="section-description">Stack más completo y robusto, recomendado para productos complejos que
+              requieren mejor organización, escalabilidad y seguridad del lado del cliente. Ideal para quienes buscan
+              crear aplicaciones empresariales o dar mantenimiento a productos avanzados.</p>
+          </div>
+          <div class="card-grid">
+            <div class="interactive-card tech-card-item">
+              <div class="tech-card-icon-container">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript Logo" class="tech-card-logo typescript-logo">
+              </div>
+              <h3 class="card-title">TypeScript</h3>
+              <p class="card-description">Tipado estático, interfaces y desarrollo enterprise para proyectos que requieren robustez y
+                mantenibilidad</p>
+              <div class="card-tags">
+                <span class="tag">Type Safety</span>
+                <span class="tag">Interfaces</span>
+                <span class="tag">Enterprise Ready</span>
+              </div>
+            </div>
+            <div class="interactive-card tech-card-item">
+              <div class="tech-card-icon-container">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angularjs/angularjs-original.svg" alt="Angular Logo" class="tech-card-logo angular-logo">
+              </div>
+              <h3 class="card-title">Angular</h3>
+              <p class="card-description">SPAs robustas, arquitectura modular y testing completo para aplicaciones complejas y escalables</p>
+              <div class="card-tags">
+                <span class="tag">SPA Development</span>
+                <span class="tag">Arquitectura Modular</span>
+                <span class="tag">Testing Completo</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Backend Development -->
+        <div class="content-card tech-card">
+          <div>
+            <div class="section-title-container">
+              <span class="tech-section-icon">
+                <svg class="tech-section-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                  <rect x="2" y="6" width="20" height="12" rx="2" ry="2"/>
+                  <circle cx="7" cy="12" r="1"/>
+                  <path d="M9 12h8"/>
+                  <path d="M9 16h6"/>
+                </svg>
+              </span>
+              <h3 class="section-title">Backend Development</h3>
+            </div>
+            <p class="section-description">
+              Desarrollo de soluciones integrales del lado del servidor: creación de APIs elegantes, arquitecturas
+              escalables, bases de datos relacionales y lógica limpia para un backend robusto, seguro y eficiente.
+            </p>
+          </div>
+          <div class="card-grid">
+            <div class="interactive-card tech-card-item">
+              <div class="tech-card-icon-container">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java Logo" class="tech-card-logo java-logo">
+              </div>
+              <h3 class="card-title">Java</h3>
+              <p class="card-description">Desarrollo de CRUDs completos, uso óptimo del lenguaje y patrones de diseño para aplicaciones sólidas y
+                mantenibles.</p>
+              <div class="card-tags">
+                <span class="tag">CRUD Operations</span>
+                <span class="tag">Java 8 y versiones posteriores</span>
+                <span class="tag">Design Patterns</span>
+              </div>
+            </div>
+            <div class="interactive-card tech-card-item">
+              <div class="tech-card-icon-container">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="Spring Boot Logo" class="tech-card-logo spring-logo">
+              </div>
+              <h3 class="card-title">Spring Boot</h3>
+              <p class="card-description">Arquitectura monolítica profesional, endpoints seguros y optimizados, integración de Spring Security y
+                testing automatizado.</p>
+              <div class="card-tags">
+                <span class="tag">Monolithic Architecture</span>
+                <span class="tag">Spring Security</span>
+                <span class="tag">Optimized Endpoints</span>
+              </div>
+            </div>
+            <div class="interactive-card tech-card-item">
+              <div class="tech-card-icon-container">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="SQL Database Logo" class="tech-card-logo database-logo">
+              </div>
+              <h3 class="card-title">SQL Databases</h3>
+              <p class="card-description">Diseño de bases de datos relacionales, optimización de consultas y modelado de datos para una gestión
+                eficiente y segura de la información.</p>
+              <div class="card-tags">
+                <span class="tag">Database Design</span>
+                <span class="tag">Query Optimization</span>
+                <span class="tag">Data Modeling</span>
+              </div>
+            </div>
+            <div class="interactive-card tech-card-item">
+              <div class="tech-card-icon-container">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" alt="REST API Logo" class="tech-card-logo api-logo">
+              </div>
+              <h3 class="card-title">REST APIs</h3>
+              <p class="card-description">Diseño de APIs RESTful elegantes, documentación clara y versionado para una integración perfecta con
+                sistemas externos.</p>
+              <div class="card-tags">
+                <span class="tag">RESTful Design</span>
+                <span class="tag">API Documentation</span>
+                <span class="tag">Versioning</span>
+              </div>
+            </div>
+            <div class="interactive-card tech-card-item">
+              <div class="tech-card-icon-container">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git Logo" class="tech-card-logo git-logo">
+              </div>
+              <h3 class="card-title">Git</h3>
+              <p class="card-description">Control de versiones avanzado, manejo de ramas, resolución de conflictos y flujos de trabajo colaborativos para proyectos de cualquier escala.</p>
+              <div class="card-tags">
+                <span class="tag">Version Control</span>
+                <span class="tag">Branching Strategy</span>
+                <span class="tag">Merge Conflicts</span>
+              </div>
+            </div>
+            <div class="interactive-card tech-card-item">
+              <div class="tech-card-icon-container">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub Logo" class="tech-card-logo github-logo">
+              </div>
+              <h3 class="card-title">GitHub</h3>
+              <p class="card-description">Gestión de repositorios, pull requests, CI/CD con GitHub Actions y colaboración en equipo para desarrollo profesional.</p>
+              <div class="card-tags">
+                <span class="tag">Repository Management</span>
+                <span class="tag">GitHub Actions</span>
+                <span class="tag">Team Collaboration</span>
+              </div>
+            </div>
+            <div class="interactive-card tech-card-item">
+              <div class="tech-card-icon-container">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux Logo" class="tech-card-logo linux-logo">
+              </div>
+              <h3 class="card-title">Linux</h3>
+              <p class="card-description">Administración de servidores, bash scripting, configuración de sistemas y deployment en entornos de producción Linux.</p>
+              <div class="card-tags">
+                <span class="tag">Server Administration</span>
+                <span class="tag">Bash Scripting</span>
+                <span class="tag">System Configuration</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Indicador de scroll para sección técnica -->
+      <div class="scroll-indicator tech-scroll">
+        <span class="tech-scroll-icon">
+          <svg class="tech-scroll-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <polyline points="6 9 12 15 18 9"/>
+          </svg>
+        </span>
+        <span class="scroll-text">Sigue bajando para ver más información y servicios</span>
+      </div>
+
+      <!-- Nueva sección de adaptabilidad tecnológica -->
+      <div class="content-card tech-card">
+        <div>
+          <h3 class="section-title">
+            <span class="tech-section-icon">
+              <svg class="tech-section-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                <polyline points="7.5 4.21 12 6.81 16.5 4.21"/>
+                <polyline points="7.5 19.79 7.5 14.6 3 12"/>
+                <polyline points="21 12 16.5 14.6 16.5 19.79"/>
+                <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                <line x1="12" y1="22.08" x2="12" y2="12"/>
+              </svg>
+            </span>
+            Adaptabilidad Tecnológica
+          </h3>
+          <p class="section-description">
+            Como profesional de vanguardia, me comprometo a aprender y dominar cualquier tecnología que tu proyecto
+            requiera
+          </p>
+        </div>
+
+        <div class="feature-grid">
+          <div class="centered-card tech-feature-card">
+            <div class="tech-feature-icon-container">
+              <svg class="tech-feature-icon learning-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+                <line x1="10" y1="9" x2="10" y2="9"/>
+                <line x1="14" y1="9" x2="14" y2="9"/>
+              </svg>
+            </div>
+            <h4 class="feature-title">Aprendizaje Acelerado</h4>
+            <p class="feature-description">Capacidad de dominar nuevas tecnologías en tiempo récord para cumplir con los requerimientos específicos
+              de tu proyecto.</p>
+            <div class="mini-tags">
+              <span class="mini-tag">Curva de aprendizaje rápida</span>
+              <span class="mini-tag">Documentación exhaustiva</span>
+              <span class="mini-tag">Mejores prácticas</span>
+            </div>
+          </div>
+
+          <div class="centered-card tech-feature-card">
+            <div class="tech-feature-icon-container">
+              <svg class="tech-feature-icon maintenance-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+              </svg>
+            </div>
+            <h4 class="feature-title">Mantenimiento & Soporte</h4>
+            <p class="feature-description">No solo desarrollo tu proyecto, sino que también puedo dar mantenimiento, resolver issues y optimizar
+              sistemas existentes.</p>
+            <div class="mini-tags">
+              <span class="mini-tag">Debugging avanzado</span>
+              <span class="mini-tag">Optimización de rendimiento</span>
+              <span class="mini-tag">Soporte continuo</span>
+            </div>
+          </div>
+
+          <div class="centered-card tech-feature-card">
+            <div class="tech-feature-icon-container">
+              <svg class="tech-feature-icon consulting-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                <path d="M13 17l2-2-2-2"/>
+                <path d="M11 7L9 9l2 2"/>
+              </svg>
+            </div>
+            <h4 class="feature-title">Consultoría Técnica</h4>
+            <p class="feature-description">Asesoría para elegir las mejores tecnologías para tu proyecto, considerando escalabilidad, mantenimiento
+              y costos.</p>
+            <div class="mini-tags">
+              <span class="mini-tag">Arquitectura de soluciones</span>
+              <span class="mini-tag">Análisis de tecnologías</span>
+              <span class="mini-tag">Roadmap tecnológico</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cta-section tech-cta">
+          <h4 class="cta-title">¿Tu proyecto requiere tecnologías específicas?</h4>
+          <p class="cta-description">No te preocupes si tu stack tecnológico es diferente. Mi compromiso es aprender y dominar cualquier
+            tecnología que tu proyecto necesite para garantizar el éxito.</p>
+          <button class="btn-primary tech-cta-btn" (click)="scrollToContact()">
+            <svg class="btn-icon tech-cta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+              <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+              <line x1="12" y1="22.08" x2="12" y2="12"/>
+            </svg>
+            Consultar Adaptabilidad
+          </button>
+        </div>
+      </div>
+
+      <div class="btn-container">
+        <button class="btn-secondary" (click)="cerrarYVolver()">
+          Cerrar
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Sección Empresarial -->
+<section id="empresarial" class="dark-section business-section" *ngIf="activeMenu === 'business'">
+  <div class="section-container">
+    <div class="section-header">
+      <div class="business-header-icon">
+        <svg class="business-header-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+          <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+          <line x1="8" y1="21" x2="16" y2="21"/>
+          <line x1="12" y1="17" x2="12" y2="21"/>
+        </svg>
+      </div>
+      <span class="section-header-title">Soluciones Empresariales</span>
+    </div>
+    <div>
+      <h2 class="main-title">
+        <span class="business-main-icon">
+          <svg class="business-title-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14,2 14,8 20,8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+            <polyline points="10,9 9,9 8,9"/>
+          </svg>
+        </span>
+        Soluciones Empresariales
+      </h2>
+      <p class="main-subtitle">
+        No te preocupes si no conoces términos técnicos. Te explico todo de manera sencilla y me enfoco en los
+        resultados que obtendrás para tu negocio.
+      </p>
+
+      <div class="content-card business-benefits">
+        <div class="feature-grid">
+          <div class="centered-card business-card">
+            <div class="business-card-icon-container">
+              <svg class="business-card-icon target-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <circle cx="12" cy="12" r="10"/>
+                <circle cx="12" cy="12" r="6"/>
+                <circle cx="12" cy="12" r="2"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Enfoque en Resultados</h3>
+            <p class="feature-description">No te abrumo con detalles técnicos. Me concentro en lo que realmente importa: hacer crecer tu negocio.</p>
+          </div>
+
+          <div class="centered-card business-card">
+            <div class="business-card-icon-container">
+              <svg class="business-card-icon communication-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Comunicación Clara</h3>
+            <p class="feature-description">Te explico todo en términos simples. No necesitas ser experto en tecnología para entender los beneficios.</p>
+          </div>
+
+          <div class="centered-card business-card">
+            <div class="business-card-icon-container">
+              <svg class="business-card-icon partnership-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                <circle cx="12" cy="7" r="4"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                <path d="M8 21l1.5-7.5L12 16l2.5-2.5L16 21"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Asesoría Personalizada</h3>
+            <p class="feature-description">Te ayudo a entender qué necesitas exactamente para tu negocio y te guío en cada paso del proceso.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="cta-section business-cta">
+        <h3 class="cta-title">¿Listo para dar el siguiente paso?</h3>
+        <p class="cta-description">Agenda una asesoría gratuita para que podamos construir juntos la solución perfecta para tu negocio.</p>
+
+        <div class="button-group">
+          <button class="btn-primary business-contact-btn" (click)="scrollToContact()">
+            <svg class="btn-icon contact-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            Contactar Ahora
+          </button>
+          <div class="whatsapp-info">
+            <span>O escribe directamente por WhatsApp:</span>
+            <button class="btn-secondary business-whatsapp-btn" (click)="openWhatsApp()">
+              <svg class="btn-icon whatsapp-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </svg>
+              WhatsApp
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="btn-container">
+        <button class="btn-secondary" (click)="cerrarYVolver()">
+          Cerrar
+        </button>
+      </div>
+      
+      <!-- Indicador de scroll para sección empresarial -->
+      <div class="scroll-indicator business-scroll">
+        <span class="business-scroll-icon">
+          <svg class="business-scroll-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <polyline points="6 9 12 15 18 9"/>
+          </svg>
+        </span>
+        <span class="scroll-text">Desliza hacia abajo para descubrir más beneficios</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Servicios Section -->
+<section id="servicios" class="dark-section services-section">
+  <div class="section-container">
+    <h2 class="main-title">Servicios Profesionales</h2>
+    <p class="main-subtitle">
+      Soluciones web integrales para las necesidades que tu negocio desee cubrir. Estos son los servicios más comunes
+      que requieren las empresas al adquirir soluciones digitales, todos enfocados en crear experiencias web
+      excepcionales.
+    </p>
+
+    <div class="services-container">
+      <div class="service-accordion" [class.expanded]="isServiceExpanded('ecommerce')" (click)="toggleService('ecommerce')">
+        <div class="service-header">
+          <div class="service-icon-container">
+            <img src="https://img.icons8.com/fluency/96/shopping-cart.png" alt="E-commerce Icon" class="service-icon-img ecommerce-icon">
+          </div>
+          <h3 class="service-title">Puntos de Venta</h3>
+          <div class="expand-indicator" [class.expanded]="isServiceExpanded('ecommerce')">+</div>
+        </div>
+        <div class="service-content" [class.show]="isServiceExpanded('ecommerce')">
+          <p class="service-description">Sistemas de e-commerce completos con gestión de inventario, pagos seguros y experiencia de usuario
+            optimizada.</p>
+          <div class="service-features">
+            <div class="service-feature">
+              <img src="https://img.icons8.com/fluency/48/shopping-cart.png" alt="Shopping Cart" class="feature-icon-img">
+              <span class="feature-text">Catálogo de productos dinámico</span>
+            </div>
+            <div class="service-feature">
+              <img src="https://img.icons8.com/fluency/48/bank-card-back-side.png" alt="Payment" class="feature-icon-img">
+              <span class="feature-text">Pagos seguros integrados</span>
+            </div>
+            <div class="service-feature">
+              <img src="https://img.icons8.com/fluency/48/cardboard-box.png" alt="Inventory" class="feature-icon-img">
+              <span class="feature-text">Gestión de inventario automática</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="service-accordion" [class.expanded]="isServiceExpanded('menus')" (click)="toggleService('menus')">
+        <div class="service-header">
+          <div class="service-icon-container">
+            <img src="https://img.icons8.com/fluency/96/menu.png" alt="Digital Menu Icon" class="service-icon-img menu-icon">
+          </div>
+          <h3 class="service-title">Menús Digitales</h3>
+          <div class="expand-indicator" [class.expanded]="isServiceExpanded('menus')">+</div>
+        </div>
+        <div class="service-content" [class.show]="isServiceExpanded('menus')">
+          <p class="service-description">Menús interactivos y atractivos que mejoran la experiencia del cliente y facilitan la toma de decisiones.</p>
+          <div class="service-features">
+            <div class="service-feature">
+              <img src="https://img.icons8.com/fluency/48/smartphone.png" alt="Mobile Responsive" class="feature-icon-img">
+              <span class="feature-text">Diseño responsivo para móviles</span>
+            </div>
+            <div class="service-feature">
+              <img src="https://img.icons8.com/fluency/48/paint-palette.png" alt="Design" class="feature-icon-img">
+              <span class="feature-text">Interfaz atractiva y moderna</span>
+            </div>
+            <div class="service-feature">
+              <img src="https://img.icons8.com/fluency/48/lightning-bolt.png" alt="Fast Navigation" class="feature-icon-img">
+              <span class="feature-text">Navegación rápida e intuitiva</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="service-accordion" [class.expanded]="isServiceExpanded('informative')" (click)="toggleService('informative')">
+        <div class="service-header">
+          <div class="service-icon-container">
+            <img src="https://img.icons8.com/fluency/96/company.png" alt="Corporate Website Icon" class="service-icon-img corporate-icon">
+          </div>
+          <h3 class="service-title">Páginas Informativas</h3>
+          <div class="expand-indicator" [class.expanded]="isServiceExpanded('informative')">+</div>
+        </div>
+        <div class="service-content" [class.show]="isServiceExpanded('informative')">
+          <p class="service-description">Sitios web profesionales que comunican efectivamente tu propuesta de valor y construyen confianza.</p>
+          <div class="service-features">
+            <div class="service-feature">
+              <img src="https://img.icons8.com/fluency/48/seo.png" alt="SEO" class="feature-icon-img">
+              <span class="feature-text">Contenido optimizado para SEO</span>
+            </div>
+            <div class="service-feature">
+              <img src="https://img.icons8.com/fluency/48/target.png" alt="Conversions" class="feature-icon-img">
+              <span class="feature-text">Enfoque en conversiones</span>
+            </div>
+            <div class="service-feature">
+              <img src="https://img.icons8.com/fluency/48/contact-card.png" alt="Contact Forms" class="feature-icon-img">
+              <span class="feature-text">Formularios de contacto integrados</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="service-accordion" [class.expanded]="isServiceExpanded('inventory')" (click)="toggleService('inventory')">
+        <div class="service-header">
+          <div class="service-icon-container">
+            <img src="https://img.icons8.com/fluency/96/combo-chart.png" alt="Inventory System Icon" class="service-icon-img inventory-icon">
+          </div>
+          <h3 class="service-title">Sistemas de Inventario</h3>
+          <div class="expand-indicator" [class.expanded]="isServiceExpanded('inventory')">+</div>
+        </div>
+        <div class="service-content" [class.show]="isServiceExpanded('inventory')">
+          <p class="service-description">Soluciones de gestión empresarial que optimizan procesos y mejoran la eficiencia operativa.</p>
+          <div class="service-features">
+            <div class="service-feature">
+              <img src="https://img.icons8.com/fluency/48/graph.png" alt="Real-time Reports" class="feature-icon-img">
+              <span class="feature-text">Reportes en tiempo real</span>
+            </div>
+            <div class="service-feature">
+              <img src="https://img.icons8.com/fluency/48/synchronize.png" alt="Sync" class="feature-icon-img">
+              <span class="feature-text">Sincronización automática</span>
+            </div>
+            <div class="service-feature">
+              <img src="https://img.icons8.com/fluency/48/multiple-devices.png" alt="Multi-device" class="feature-icon-img">
+              <span class="feature-text">Acceso desde cualquier dispositivo</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="service-accordion" [class.expanded]="isServiceExpanded('maintenance')" (click)="toggleService('maintenance')">
+        <div class="service-header">
+          <div class="service-icon-container">
+            <img src="https://img.icons8.com/fluency/96/maintenance.png" alt="Maintenance Icon" class="service-icon-img maintenance-icon">
+          </div>
+          <h3 class="service-title">Mantenimiento Web</h3>
+          <div class="expand-indicator" [class.expanded]="isServiceExpanded('maintenance')">+</div>
+        </div>
+        <div class="service-content" [class.show]="isServiceExpanded('maintenance')">
+          <p class="service-description">Actualizaciones regulares, mejoras de rendimiento y optimización continua de sitios existentes.</p>
+          <div class="service-features">
+            <div class="service-feature">
+              <img src="https://img.icons8.com/fluency/48/security-checked.png" alt="Security" class="feature-icon-img">
+              <span class="feature-text">Seguridad actualizada</span>
+            </div>
+            <div class="service-feature">
+              <img src="https://img.icons8.com/fluency/48/speed.png" alt="Speed Optimization" class="feature-icon-img">
+              <span class="feature-text">Optimización de velocidad</span>
+            </div>
+            <div class="service-feature">
+              <img src="https://img.icons8.com/fluency/48/monitor.png" alt="Monitoring" class="feature-icon-img">
+              <span class="feature-text">Monitoreo continuo</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="service-accordion" [class.expanded]="isServiceExpanded('optimization')" (click)="toggleService('optimization')">
+        <div class="service-header">
+          <div class="service-icon-container">
+            <img src="https://img.icons8.com/fluency/96/dashboard.png" alt="Optimization Icon" class="service-icon-img optimization-icon">
+          </div>
+          <h3 class="service-title">Optimización</h3>
+          <div class="expand-indicator" [class.expanded]="isServiceExpanded('optimization')">+</div>
+        </div>
+        <div class="service-content" [class.show]="isServiceExpanded('optimization')">
+          <p class="service-description">Mejoras de velocidad, SEO y experiencia de usuario para maximizar el impacto de tu presencia digital.</p>
+          <div class="service-features">
+            <div class="service-feature">
+              <img src="https://img.icons8.com/fluency/48/search.png" alt="SEO Advanced" class="feature-icon-img">
+              <span class="feature-text">Optimización SEO avanzada</span>
+            </div>
+            <div class="service-feature">
+              <img src="https://img.icons8.com/fluency/48/smartphone-tablet.png" alt="Mobile Experience" class="feature-icon-img">
+              <span class="feature-text">Experiencia móvil mejorada</span>
+            </div>
+            <div class="service-feature">
+              <img src="https://img.icons8.com/fluency/48/analytics.png" alt="Performance Analysis" class="feature-icon-img">
+              <span class="feature-text">Análisis de rendimiento</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Servicio personalizado elegante y resumido -->
+      <div class="service-accordion featured-service" [class.expanded]="isServiceExpanded('custom')" (click)="toggleService('custom')">
+        <div class="service-header">
+          <div class="service-icon-container">
+            <img src="https://img.icons8.com/fluency/96/development-skill.png" alt="Custom Solutions Icon" class="service-icon-img custom-icon">
+          </div>
+          <h3 class="service-title">Soluciones Personalizadas</h3>
+          <div class="expand-indicator" [class.expanded]="isServiceExpanded('custom')">+</div>
+        </div>
+        <div class="service-content" [class.show]="isServiceExpanded('custom')">
+          <p class="service-description">¿No ves el servicio que buscas? Cuéntame tu idea: la mayoría de los proyectos que realizo son soluciones
+            web a medida. Si tienes una necesidad especial, la analizamos y creamos juntos la mejor solución digital
+            para tu empresa.</p>
+          <div class="service-features">
+            <div class="service-feature">
+              <img src="https://img.icons8.com/fluency/48/idea.png" alt="Requirements Analysis" class="feature-icon-img">
+              <span class="feature-text">Análisis de requerimientos únicos</span>
+            </div>
+            <div class="service-feature">
+              <img src="https://img.icons8.com/fluency/48/rocket.png" alt="Custom Development" class="feature-icon-img">
+              <span class="feature-text">Desarrollo a la medida</span>
+            </div>
+            <div class="service-feature">
+              <img src="https://img.icons8.com/fluency/48/handshake.png" alt="Support" class="feature-icon-img">
+              <span class="feature-text">Acompañamiento y asesoría</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Fin servicio personalizado -->
+    </div>
+  </div>
+</section>
+
+<!-- Filosofía Section -->
+<section class="dark-section philosophy-section">
+  <div class="section-container">
+    <!-- Philosophy Header -->
+    <div class="philosophy-header">
+      <div class="philosophy-header-icon">
+        <img src="https://img.icons8.com/fluency/96/idea-sharing.png" alt="Philosophy Icon" class="philosophy-icon">
+      </div>
+      <h2 class="philosophy-main-title">Mi Filosofía Digital</h2>
+      <p class="philosophy-subtitle">
+        Lo que me diferencia no es solo la tecnología que uso, sino <strong>cómo transformo la visión de tu negocio</strong> 
+        en una presencia digital que <strong>realmente genere resultados</strong>. Mi enfoque va más allá del código.
+      </p>
+    </div>
+
+    <div class="content-sections">
+      <!-- Core Philosophy -->
+      <div class="content-card philosophy-core">
+        <div class="philosophy-section-header">
+          <img src="https://img.icons8.com/fluency/64/rocket.png" alt="Vision Icon" class="section-icon">
+          <h3 class="section-title">¿Por qué una Página Web Profesional Conmigo?</h3>
+        </div>
+        <p class="section-description">
+          Una página web es mucho más que código y diseño: es tu <strong>embajador digital 24/7</strong>, 
+          tu <strong>vendedor que nunca descansa</strong> y tu <strong>diferenciador competitivo</strong>. 
+          Mi enfoque único combina experiencia como consultor, visión empresarial y pasión por la innovación.
+        </p>
+        
+        <div class="philosophy-pillars">
+          <div class="philosophy-pillar">
+            <div class="pillar-icon-container">
+              <img src="https://img.icons8.com/fluency/64/target.png" alt="Strategy Icon" class="pillar-icon">
+            </div>
+            <h4 class="pillar-title">Estrategia Empresarial</h4>
+            <p class="pillar-description">No solo desarrollo sitios web, diseño estrategias digitales que impulsan el crecimiento real de tu negocio.</p>
+          </div>
+          
+          <div class="philosophy-pillar">
+            <div class="pillar-icon-container">
+              <img src="https://img.icons8.com/fluency/64/business-contact.png" alt="Consulting Icon" class="pillar-icon">
+            </div>
+            <h4 class="pillar-title">Experiencia como Consultor</h4>
+            <p class="pillar-description">Mi experiencia consultando diversos proyectos me permite entender rápidamente las necesidades específicas de cada negocio y ofrecer soluciones adaptadas que realmente generen resultados.</p>
+          </div>
+          
+          <div class="philosophy-pillar">
+            <div class="pillar-icon-container">
+              <img src="https://img.icons8.com/fluency/64/innovation.png" alt="Innovation Icon" class="pillar-icon">
+            </div>
+            <h4 class="pillar-title">Innovación Continua</h4>
+            <p class="pillar-description">Me adapto y aprendo cualquier tecnología que tu proyecto necesite. Tu visión no tiene límites técnicos.</p>
+          </div>
+          
+          <div class="philosophy-pillar">
+            <div class="pillar-icon-container">
+              <img src="https://img.icons8.com/fluency/64/guarantee.png" alt="Quality Icon" class="pillar-icon">
+            </div>
+            <h4 class="pillar-title">Calidad Garantizada</h4>
+            <p class="pillar-description">Cada proyecto es una obra maestra. No entrego simplemente código, entrego soluciones que transforman negocios.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Web vs Social Media Comparison -->
+      <div class="content-card web-vs-social-section">
+        <div class="philosophy-section-header">
+          <img src="https://img.icons8.com/fluency/64/web-design.png" alt="Web vs Social" class="section-icon">
+          <h3 class="section-title">¿Por qué una Página Web vs Solo Redes Sociales?</h3>
+        </div>
+        <p class="section-description">
+          Muchos negocios creen que con redes sociales es suficiente. La realidad es que <strong>una página web profesional 
+          es tu activo digital más valioso</strong>. Te explico la diferencia que puede transformar tu negocio.
+        </p>
+        
+        <div class="web-social-grid">
+          <div class="web-social-card negative-social">
+            <div class="web-social-header">
+              <img src="https://img.icons8.com/fluency/48/instagram-new.png" alt="Social Media" class="web-social-icon negative-icon">
+              <h4 class="web-social-title">Solo Redes Sociales</h4>
+              <div class="warning-badge">
+                <img src="https://img.icons8.com/fluency/20/warning-shield.png" alt="Warning" class="warning-icon">
+                <span>Riesgoso</span>
+              </div>
+            </div>
+            <ul class="web-social-list">
+              <li>
+                <img src="https://img.icons8.com/fluency/24/clock.png" alt="Temporal" class="list-item-icon">
+                <span>Contenido temporal que desaparece</span>
+              </li>
+                             <li>
+                 <img src="https://img.icons8.com/fluency/24/bot.png" alt="Algorithm" class="list-item-icon">
+                 <span>Dependes de algoritmos que cambian</span>
+               </li>
+              <li>
+                <img src="https://img.icons8.com/fluency/24/no-entry.png" alt="No Control" class="list-item-icon">
+                <span>Cero control sobre tu presencia</span>
+              </li>
+              <li>
+                <img src="https://img.icons8.com/fluency/24/crowd.png" alt="Competition" class="list-item-icon">
+                <span>Competencia con miles de posts</span>
+              </li>
+              <li>
+                <img src="https://img.icons8.com/fluency/24/door.png" alt="Limitations" class="list-item-icon">
+                <span>Limitaciones para mostrar productos</span>
+              </li>
+              <li>
+                <img src="https://img.icons8.com/fluency/24/collapse.png" alt="Dependency" class="list-item-icon">
+                <span>Si cierran la plataforma, pierdes todo</span>
+              </li>
+            </ul>
+          </div>
+          
+          <div class="web-social-card positive-web">
+            <div class="web-social-header">
+              <img src="https://img.icons8.com/fluency/48/domain.png" alt="Professional Website" class="web-social-icon positive-icon">
+              <h4 class="web-social-title">Página Web Profesional</h4>
+              <div class="success-badge">
+                <img src="https://img.icons8.com/fluency/20/shield.png" alt="Success" class="success-icon">
+                <span>Tu Propiedad</span>
+              </div>
+            </div>
+            <ul class="web-social-list">
+              <li>
+                <img src="https://img.icons8.com/fluency/24/infinity.png" alt="Permanent" class="list-item-icon">
+                <span>Presencia permanente 24/7</span>
+              </li>
+              <li>
+                <img src="https://img.icons8.com/fluency/24/settings.png" alt="Control" class="list-item-icon">
+                <span>Control total sobre tu imagen</span>
+              </li>
+              <li>
+                <img src="https://img.icons8.com/fluency/24/search.png" alt="SEO" class="list-item-icon">
+                <span>Posicionamiento SEO natural en Google</span>
+              </li>
+              <li>
+                <img src="https://img.icons8.com/fluency/24/home.png" alt="Ownership" class="list-item-icon">
+                <span>Es TU espacio digital, nadie te lo quita</span>
+              </li>
+              <li>
+                <img src="https://img.icons8.com/fluency/24/expand.png" alt="Unlimited" class="list-item-icon">
+                <span>Espacio ilimitado para mostrar todo</span>
+              </li>
+                             <li>
+                 <img src="https://img.icons8.com/fluency/24/star.png" alt="Premium" class="list-item-icon">
+                 <span>Clientes de mayor calidad y confianza</span>
+               </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Impactful CTA for this section -->
+        <div class="web-social-cta">
+          <div class="web-social-cta-content">
+            <h4 class="web-social-cta-title">Las redes sociales te conectan, una página web te posiciona</h4>
+            <p class="web-social-cta-description">
+              No dependas solo de plataformas que pueden cambiar de la noche a la mañana. 
+              <strong>Construye tu propio territorio digital</strong> que crezca con tu negocio.
+            </p>
+            <div class="web-social-stats">
+              <div class="stat-item">
+                <img src="https://img.icons8.com/fluency/32/commercial.png" alt="Business Growth" class="stat-icon">
+                <div class="stat-content">
+                  <span class="stat-number">85%</span>
+                  <span class="stat-text">de consumidores buscan en Google antes de comprar</span>
+                </div>
+              </div>
+              <div class="stat-item">
+                <img src="https://img.icons8.com/fluency/32/trust.png" alt="Trust" class="stat-icon">
+                <div class="stat-content">
+                  <span class="stat-number">75%</span>
+                  <span class="stat-text">más confianza en negocios con página web</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Comparison Section Enhanced -->
+      <div class="content-card comparison-section-enhanced">
+        <div class="philosophy-section-header">
+          <img src="https://img.icons8.com/fluency/64/compare.png" alt="Comparison Icon" class="section-icon">
+          <h3 class="section-title">La Diferencia que Marca la Diferencia</h3>
+        </div>
+        <p class="section-description">
+          No todos los desarrolladores son iguales. Mi enfoque combina experiencia empresarial real, 
+          estándares bancarios de calidad y una visión estratégica que va más allá de la programación.
+        </p>
+        
+        <div class="comparison-grid-enhanced">
+          <div class="comparison-card negative-comparison-enhanced">
+            <div class="comparison-header">
+              <img src="https://img.icons8.com/fluency/48/cancel.png" alt="Generic Approach" class="comparison-icon negative-icon">
+              <h4 class="comparison-title">Desarrolladores Genéricos</h4>
+            </div>
+            <ul class="comparison-list-enhanced">
+              <li><img src="https://img.icons8.com/fluency/24/cross-mark.png" alt="X" class="list-icon"> Solo se enfocan en el código técnico</li>
+              <li><img src="https://img.icons8.com/fluency/24/cross-mark.png" alt="X" class="list-icon"> Sin comprensión del negocio real</li>
+              <li><img src="https://img.icons8.com/fluency/24/cross-mark.png" alt="X" class="list-icon"> Proyectos sin estrategia empresarial</li>
+              <li><img src="https://img.icons8.com/fluency/24/cross-mark.png" alt="X" class="list-icon"> Comunicación técnica confusa</li>
+              <li><img src="https://img.icons8.com/fluency/24/cross-mark.png" alt="X" class="list-icon"> Sin experiencia en sectores críticos</li>
+              <li><img src="https://img.icons8.com/fluency/24/cross-mark.png" alt="X" class="list-icon"> Limitados a tecnologías específicas</li>
+            </ul>
+          </div>
+          
+          <div class="comparison-card positive-comparison-enhanced">
+            <div class="comparison-header">
+              <img src="https://img.icons8.com/fluency/48/trophy.png" alt="My Approach" class="comparison-icon positive-icon">
+              <h4 class="comparison-title">Mi Enfoque Diferenciador</h4>
+            </div>
+            <ul class="comparison-list-enhanced">
+              <li><img src="https://img.icons8.com/fluency/24/checked.png" alt="✓" class="list-icon"> Estratega digital con visión empresarial</li>
+              <li><img src="https://img.icons8.com/fluency/24/checked.png" alt="✓" class="list-icon"> Experiencia como consultor = soluciones adaptadas</li>
+              <li><img src="https://img.icons8.com/fluency/24/checked.png" alt="✓" class="list-icon"> Cada proyecto impulsa el crecimiento</li>
+              <li><img src="https://img.icons8.com/fluency/24/checked.png" alt="✓" class="list-icon"> Comunicación clara y empresarial</li>
+                              <li><img src="https://img.icons8.com/fluency/24/checked.png" alt="✓" class="list-icon"> Estándares profesionales de consultoría</li>
+              <li><img src="https://img.icons8.com/fluency/24/checked.png" alt="✓" class="list-icon"> Adaptabilidad total a cualquier tech stack</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Personal Promise Section -->
+      <div class="content-card philosophy-promise">
+        <div class="philosophy-section-header">
+          <img src="https://img.icons8.com/fluency/64/handshake.png" alt="Promise Icon" class="section-icon">
+          <h3 class="section-title">Mi Promesa Personal</h3>
+        </div>
+        <div class="promise-content">
+          <div class="promise-main">
+            <p class="promise-text">
+              No solo construyo sitios web, <strong>forjo alianzas digitales</strong>. Tu éxito es mi reputación, 
+              tu crecimiento es mi compromiso. Cada línea de código que escribo lleva mi experiencia como consultor, 
+              mi visión empresarial y mi promesa de que <strong>tu negocio va a destacar</strong>.
+            </p>
+          </div>
+          
+          <div class="promise-features">
+            <div class="promise-feature">
+              <img src="https://img.icons8.com/fluency/48/clock.png" alt="24/7 Support" class="promise-icon">
+              <div class="promise-feature-content">
+                <h4 class="promise-feature-title">Acompañamiento Continuo</h4>
+                <p class="promise-feature-text">No te abandono después del lanzamiento. Tu éxito digital es un viaje que hacemos juntos.</p>
+              </div>
+            </div>
+            
+            <div class="promise-feature">
+              <img src="https://img.icons8.com/fluency/48/graph.png" alt="Results" class="promise-icon">
+              <div class="promise-feature-content">
+                <h4 class="promise-feature-title">Resultados Medibles</h4>
+                <p class="promise-feature-text">Cada decisión técnica está enfocada en impulsar métricas reales de tu negocio.</p>
+              </div>
+            </div>
+            
+            <div class="promise-feature">
+              <img src="https://img.icons8.com/fluency/48/learning.png" alt="Learning" class="promise-icon">
+              <div class="promise-feature-content">
+                <h4 class="promise-feature-title">Evolución Constante</h4>
+                <p class="promise-feature-text">Me adapto y aprendo nuevas tecnologías para que tu proyecto nunca tenga limitaciones.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Philosophy CTA -->
+        <div class="philosophy-cta">
+          <div class="philosophy-cta-content">
+            <h4 class="philosophy-cta-title">¿Listo para trabajar con un socio digital que entiende tu negocio?</h4>
+            <p class="philosophy-cta-description">
+              No busques otro desarrollador más. Encuentra el aliado digital que va a transformar tu visión en realidad.
+            </p>
+            <div class="philosophy-cta-buttons">
+              <button class="btn-primary philosophy-contact-btn" (click)="scrollToContact()">
+                <img src="https://img.icons8.com/fluency/24/rocket.png" alt="Launch" class="btn-icon">
+                Iniciar Mi Transformación Digital
+              </button>
+              <div class="philosophy-cta-note">
+                <img src="https://img.icons8.com/fluency/20/guarantee.png" alt="Guarantee" class="note-icon">
+                <span>Asesoría inicial sin compromiso - Hablemos de tu visión</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Experiencia Section -->
+<section id="experiencia" class="dark-section experience-section">
+  <div class="section-container">
+    <h2 class="main-title">Experiencia y Enfoque</h2>
+    <p class="main-subtitle">
+      Mi trayectoria profesional me ha posicionado como un desarrollador con experiencia laboral real,
+      buenas prácticas y excelente manejo con el cliente
+    </p>
+
+    <div class="content-sections">
+      <!-- 
+      <div class="content-card">
+        <h3 class="section-title">
+          <span class="section-title-icon">👨‍💼</span>
+          Mi Experiencia Profesional
+        </h3>
+        <div class="experience-grid">
+          <div class="experience-card">
+            <div class="experience-icon">🏦</div>
+            <div class="experience-content">
+              <h4 class="experience-title">Desarrollador en Sector Bancario</h4>
+              <p class="experience-description">He trabajado como desarrollador en el sector bancario, donde aprendí la importancia de la seguridad, la
+                precisión y el manejo de datos críticos. Esta experiencia me ha dotado de las mejores prácticas de
+                desarrollo y un enfoque profesional riguroso.</p>
+            </div>
+          </div>
+
+          <div class="experience-card">
+            <div class="experience-icon">💼</div>
+            <div class="experience-content">
+              <h4 class="experience-title">Programador Web Independiente</h4>
+              <p class="experience-description">Como programador independiente, he desarrollado múltiples proyectos web para diversos clientes, lo que
+                me ha permitido perfeccionar mis habilidades de comunicación, gestión de proyectos y atención al
+                cliente.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      -->
+
+      <div class="content-card experience-quality-card">
+        <div class="experience-section-header">
+          <img src="https://img.icons8.com/fluency/64/medal.png" alt="Quality Icon" class="experience-header-icon">
+          <h3 class="section-title">Nuestro Enfoque de Calidad</h3>
+        </div>
+        <p class="experience-description">
+          Mi trayectoria combina <strong>experiencia como consultor real</strong> con <strong>pasión por la innovación</strong>, 
+          creando un enfoque único que garantiza resultados excepcionales en cada proyecto.
+        </p>
+        
+        <div class="experience-quality-grid">
+                     <div class="experience-quality-card">
+             <div class="experience-card-icon-container">
+               <img src="https://img.icons8.com/fluency/48/trophy.png" alt="Quality Pages" class="experience-card-icon">
+             </div>
+             <h4 class="experience-card-title">Páginas de Calidad</h4>
+             <p class="experience-card-description">Nos enfocamos en crear páginas web de alta calidad que no solo se vean profesionales, sino que también funcionen perfectamente y generen resultados reales para tu negocio.</p>
+           </div>
+
+          <div class="experience-quality-card">
+            <div class="experience-card-icon-container">
+              <img src="https://img.icons8.com/fluency/48/rocket.png" alt="Business Growth" class="experience-card-icon">
+            </div>
+            <h4 class="experience-card-title">Impulso al Negocio</h4>
+            <p class="experience-card-description">Nuestro objetivo principal es aumentar el crecimiento de tu negocio a través de una presencia digital estratégica y efectiva que convierta visitantes en clientes.</p>
+          </div>
+
+          <div class="experience-quality-card">
+            <div class="experience-card-icon-container">
+              <img src="https://img.icons8.com/fluency/48/communication.png" alt="Communication" class="experience-card-icon">
+            </div>
+            <h4 class="experience-card-title">Excelente Comunicación</h4>
+            <p class="experience-card-description">Mantenemos una comunicación constante y clara con cada cliente, asegurando que entiendas cada paso del proceso y estés satisfecho con el resultado final.</p>
+          </div>
+
+          <div class="experience-quality-card">
+            <div class="experience-card-icon-container">
+              <img src="https://img.icons8.com/fluency/48/certificate.png" alt="Real Experience" class="experience-card-icon">
+            </div>
+            <h4 class="experience-card-title">Experiencia Real</h4>
+            <p class="experience-card-description">Mi experiencia en el sector bancario y como desarrollador independiente me ha enseñado a manejar proyectos complejos con la misma dedicación que los más simples.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contacto Section -->
+<section id="contacto" class="dark-section contact-section contact-conversion-optimized">
+  <div class="section-container">
+    <!-- Contact Header Optimizado para Conversión -->
+    <div class="contact-conversion-header">
+      <h2 class="contact-main-title-optimized">
+        <span class="contact-title-icon">
+          <img src="https://img.icons8.com/fluency/64/rocket.png" alt="Launch" class="title-icon-img">
+        </span>
+        ¿Listo para Transformar tu Negocio?
+      </h2>
+      
+      <p class="contact-subtitle-optimized">
+        Desarrollemos juntos una <strong>presencia digital profesional</strong> que <strong>garantice el crecimiento</strong> 
+        de tu negocio y te posicione como líder en tu sector.
+      </p>
+    </div>
+
+    <div class="contact-content">
+      <div class="contact-info-card-optimized">
+        <!-- Hero Image Section -->
+        <div class="contact-hero-image">
+          <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=85" alt="Successful Business" class="hero-img">
+          <div class="hero-overlay">
+            <div class="success-badge">
+              <img src="https://img.icons8.com/fluency/32/trophy.png" alt="Success" class="success-icon">
+              <span class="success-text">¡Crecimiento garantizado!</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-info-content">
+          <h3 class="contact-info-title-optimized">
+            <img src="https://img.icons8.com/fluency/40/handshake.png" alt="Partnership" class="title-icon">
+            Tu Socio Digital de Confianza
+          </h3>
+          
+          <p class="contact-info-description-optimized">
+            <strong>No busques otro desarrollador más.</strong> Una vez que tengas tu página web profesional, 
+            <strong>será cuestión de tiempo</strong> para que tu producto se posicione naturalmente en la red. 
+            La calidad habla por sí sola y <strong>los resultados llegan cuando el trabajo está bien hecho</strong>.
+          </p>
+
+          <!-- Value Proposition Cards -->
+          <div class="value-proposition-cards">
+                         <div class="value-card">
+               <img src="https://img.icons8.com/fluency/48/rocket.png" alt="Growth" class="value-icon">
+               <div class="value-content">
+                 <h4 class="value-title">Resultados Rápidos</h4>
+                 <p class="value-description">Tu página web estará generando leads desde el momento del lanzamiento</p>
+               </div>
+             </div>
+
+                         <div class="value-card">
+               <img src="https://img.icons8.com/fluency/48/business.png" alt="Consulting Experience" class="value-icon">
+               <div class="value-content">
+                 <h4 class="value-title">Experiencia como Consultor</h4>
+                 <p class="value-description">Amplia experiencia en diversos proyectos e implementación de soluciones empresariales</p>
+               </div>
+             </div>
+
+                         <div class="value-card">
+               <img src="https://img.icons8.com/fluency/48/customer-support.png" alt="Support" class="value-icon">
+               <div class="value-content">
+                 <h4 class="value-title">Soporte Completo</h4>
+                 <p class="value-description">No te abandono después del lanzamiento</p>
+               </div>
+             </div>
+          </div>
+
+
+
+          <!-- Included Services -->
+          <div class="included-services">
+            <div class="services-header">
+              <img src="https://img.icons8.com/fluency/32/gift.png" alt="Gift" class="services-icon">
+              <h4 class="services-title">Servicios Incluidos</h4>
+            </div>
+            <ul class="services-list">
+              <li>
+                <img src="https://img.icons8.com/fluency/20/checked.png" alt="Check" class="check-icon">
+                Asesoría estratégica inicial incluida
+              </li>
+              <li>
+                <img src="https://img.icons8.com/fluency/20/checked.png" alt="Check" class="check-icon">
+                Optimización básica para buscadores
+              </li>
+              <li>
+                <img src="https://img.icons8.com/fluency/20/checked.png" alt="Check" class="check-icon">
+                Soporte técnico durante el desarrollo
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-card-optimized">
+        <div class="form-header-optimized">
+          <div class="form-urgency-indicator">
+            <img src="https://img.icons8.com/fluency/24/lightning-bolt.png" alt="Fast Response" class="lightning-icon">
+            <span class="urgency-label">RESPUESTA INMEDIATA</span>
+          </div>
+          
+          <h3 class="form-title-optimized">
+            <img src="https://img.icons8.com/fluency/48/rocket.png" alt="Launch" class="form-title-icon">
+            ¡Consigue tu Cotización Personalizada!
+          </h3>
+          
+          <div class="form-benefits-preview">
+            <div class="benefit-item">
+              <img src="https://img.icons8.com/fluency/20/checked.png" alt="Check" class="benefit-check">
+              <span>Respuesta rápida garantizada</span>
+            </div>
+            <div class="benefit-item">
+              <img src="https://img.icons8.com/fluency/20/checked.png" alt="Check" class="benefit-check">
+              <span>Cotización detallada y transparente</span>
+            </div>
+            <div class="benefit-item">
+              <img src="https://img.icons8.com/fluency/20/checked.png" alt="Check" class="benefit-check">
+              <span>Llamada estratégica GRATIS</span>
+            </div>
+          </div>
+
+          <!-- Trust Indicators -->
+          <div class="trust-indicators">
+            <div class="trust-item">
+              <img src="https://img.icons8.com/fluency/24/lock.png" alt="Secure" class="trust-icon">
+              <span>100% Seguro</span>
+            </div>
+            <div class="trust-item">
+              <img src="https://img.icons8.com/fluency/24/verified-account.png" alt="No Spam" class="trust-icon">
+              <span>Sin Spam</span>
+            </div>
+            <div class="trust-item">
+              <img src="https://img.icons8.com/fluency/24/security-checked.png" alt="Private" class="trust-icon">
+              <span>Confidencial</span>
+            </div>
+          </div>
+        </div>
+        
+        <form class="contact-form" (ngSubmit)="onSubmit()" #contactForm="ngForm">
+          <div class="form-group">
+            <div class="input-wrapper">
+              <input type="text" class="form-input" placeholder="Tu nombre *" [(ngModel)]="formData.name" name="name" required>
+              <div class="input-border"></div>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <div class="input-wrapper">
+              <input type="email" class="form-input" placeholder="Tu email *" [(ngModel)]="formData.email" name="email" required>
+              <div class="input-border"></div>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <div class="input-wrapper">
+              <input type="text" class="form-input" placeholder="Tipo de proyecto (opcional)" [(ngModel)]="formData.projectType" name="projectType">
+              <div class="input-border"></div>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <div class="input-wrapper">
+              <textarea class="form-textarea" placeholder="Cuéntame sobre tu proyecto *" [(ngModel)]="formData.message" name="message" required></textarea>
+              <div class="input-border"></div>
+            </div>
+          </div>
+          
+          <div class="form-group captcha-group">
+            <re-captcha (resolved)="onCaptchaResolved($event)" siteKey="6LcK34UrAAAAAJZgKREIlR6EEd85If5F6eKqKJCW"></re-captcha>
+          </div>
+
+          <!-- Mensaje de estado -->
+          <div class="status-message" *ngIf="showMessage" [class.success]="isSuccess" [class.error]="!isSuccess">
+            <div class="status-content">
+              <span class="status-icon">{{ isSuccess ? '✅' : '❌' }}</span>
+              <span class="status-text">{{ submitMessage }}</span>
+              <button type="button" class="status-close" (click)="closeMessage()">×</button>
+            </div>
+          </div>
+
+          <button type="submit" class="submit-btn-optimized" [disabled]="isSubmitting" [class.loading]="isSubmitting">
+            <span class="btn-text" *ngIf="!isSubmitting">
+              <img src="https://img.icons8.com/fluency/24/paper-plane.png" alt="Send Message" class="btn-icon-optimized">
+              ENVIAR SOLICITUD Y OBTENER COTIZACIÓN
+            </span>
+            <span class="btn-text loading-text" *ngIf="isSubmitting">
+              <span class="btn-spinner"></span>
+              Enviando tu solicitud...
+            </span>
+          </button>
+
+          <!-- Post-Form Conversion Elements -->
+          <div class="post-form-conversion">
+            <div class="guarantee-badge">
+              <img src="https://img.icons8.com/fluency/32/verified-badge.png" alt="Proven Results" class="guarantee-icon">
+              <div class="guarantee-text">
+                <span class="guarantee-title">Presencia Web Comprobada</span>
+                <span class="guarantee-description">Está confirmado que una presencia web profesional fortalece la personalidad y credibilidad de tu negocio</span>
+              </div>
+            </div>
+
+            <div class="next-steps-preview">
+              <h4 class="next-steps-title">
+                <img src="https://img.icons8.com/fluency/24/process.png" alt="Process" class="process-icon">
+                ¿Qué pasa después de enviar el formulario?
+              </h4>
+              <div class="steps-timeline">
+                                 <div class="step-item">
+                   <div class="step-number">1</div>
+                   <div class="step-content">
+                     <span class="step-title">Respuesta rápida</span>
+                     <span class="step-description">Si tu contacto fue por correo o WhatsApp, te responderemos lo más rápido posible</span>
+                   </div>
+                 </div>
+                                 <div class="step-item">
+                   <div class="step-number">2</div>
+                   <div class="step-content">
+                     <span class="step-title">Reunión personalizada</span>
+                     <span class="step-description">Organizamos una reunión ya sea presencial o en línea para analizar tu proyecto</span>
+                   </div>
+                 </div>
+                                 <div class="step-item">
+                   <div class="step-number">3</div>
+                   <div class="step-content">
+                     <span class="step-title">Propuesta detallada</span>
+                     <span class="step-description">Días después recibes la propuesta completa con el plan y cotización personalizada</span>
+                   </div>
+                 </div>
+              </div>
+            </div>
+
+                         <!-- Final CTA -->
+             <div class="final-cta-section">
+               <div class="commitment-note">
+                 <img src="https://img.icons8.com/fluency/20/handshake.png" alt="Commitment" class="commitment-icon">
+                 <span class="commitment-text">Me comprometo a brindarte un servicio de calidad excepcional</span>
+               </div>
+             </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>

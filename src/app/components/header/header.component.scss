@@ -1,0 +1,531 @@
+/* Header/Navigation */
+.header {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 100%);
+  backdrop-filter: blur(15px);
+  z-index: 1000;
+  border-bottom: 1px solid rgba(64,224,208,0.3);
+  box-shadow: 0 4px 25px rgba(0,0,0,0.4);
+  transition: all 0.4s cubic-bezier(0.175,0.885,0.32,1.275);
+}
+
+/* Modo compacto cuando se hace scroll */
+.header-compact {
+  background: rgba(15, 15, 35, 0.98);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(64,224,208,0.4);
+  box-shadow: 0 2px 15px rgba(0,0,0,0.6);
+}
+
+.header-compact .nav {
+  padding: 0.8rem 2rem;
+}
+
+.header-compact .brand-icon {
+  width: 45px;
+  height: 45px;
+}
+
+.header-compact .prometheus-symbol {
+  width: 30px;
+  height: 40px;
+}
+
+.header-compact .brand-text h1 {
+  font-size: 1.6rem;
+}
+
+.header-compact .brand-subtitle {
+  font-size: 0.9rem;
+}
+
+.header-compact .philosophy-quote {
+  font-size: 0.7rem;
+  opacity: 0.8;
+}
+
+.header-compact .nav-link {
+  padding: 0.6rem 1.2rem;
+  font-size: 0.9rem;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 1.5em;
+}
+
+.brand-icon {
+  position: relative;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Símbolo de Prometeo - Antorcha con fuego */
+.prometheus-symbol {
+  position: relative;
+  width: 40px;
+  height: 50px;
+  animation: float 3s ease-in-out infinite;
+}
+
+.torch {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 4px;
+  height: 25px;
+  background: linear-gradient(180deg, #8a2be2 0%, #40e0d0 100%);
+  transform: translateX(-50%);
+  border-radius: 2px;
+  box-shadow: 0 10px rgba(64, 224, 208, 0.5);
+}
+
+.flame {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 12px;
+  height: 20px;
+  background: linear-gradient(180deg, #ff6b35 0%, #ff8250 100%);
+  border-radius: 50% 50%;
+  transform: translateX(-50%);
+  animation: flicker 2s ease-in-out infinite;
+  box-shadow: 0 0 15px rgba(255, 107, 53, 0.8);
+}
+
+.parks {
+  position: absolute;
+  left: 50%;
+  top: -5px;
+  width: 2px;
+  height: 8px;
+  background: #ffd700;
+  transform: translateX(-50%);
+  animation: sparkle 1.5s ease-in-out infinite;
+  box-shadow: 0 8px rgba(255, 215, 0, 0.8);
+}
+
+/* Animaciones del símbolo de Prometeo */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-5px); }
+}
+
+@keyframes flicker {
+  0%, 100% { transform: translateX(-50%) scale(1); opacity: 1; }
+  25% { transform: translateX(-50%) scale(1.1); opacity: 0.8; }
+  50% { transform: translateX(-50%) scale(0.9); opacity: 1; }
+  75% { transform: translateX(-50%) scale(1.05); opacity: 0.9; }
+}
+
+@keyframes sparkle {
+  0%, 100% { transform: translateX(-50%) translateY(0); opacity: 0.3; }
+  50% { transform: translateX(-50%) translateY(-3px); opacity: 1; }
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3em;
+}
+
+.brand-text h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin: 0;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+  background: linear-gradient(135deg, #40e0d0 0%, #8a2be2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-family: Georgia, serif;
+  letter-spacing: 1px;
+}
+
+.brand-subtitle {
+  font-size: 1rem;
+  color: #40e0d0;
+  font-weight: 500;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  font-style: italic;
+  letter-spacing: 0.5px;
+}
+
+.philosophy-quote {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.7);
+  font-style: italic;
+  font-family: Georgia, serif;
+  letter-spacing: 0.3px;
+  animation: fadeInOut 4s ease-in-out infinite;
+}
+
+@keyframes fadeInOut {
+  0%, 100% { opacity: 0.7; }
+  50% { opacity: 1; }
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 2.5rem;
+}
+
+.nav-link {
+  color: #e0e0e0;
+  text-decoration: none;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  padding: 0.8rem 1.5rem;
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid transparent;
+  backdrop-filter: blur(10px);
+  font-weight: 600;
+  position: relative;
+  overflow: hidden;
+}
+
+.nav-link:hover {
+  color: #40e0d0;
+  background: rgba(64, 224, 208, 0.1);
+  border-color: rgba(64, 224, 208, 0.3);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(64, 224, 208, 0.3);
+}
+
+/* Menú hamburguesa */
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  padding: 0.5rem;
+  z-index: 1001;
+}
+
+.nav-toggle span {
+  width: 25px;
+  height: 3px;
+  background: #40e0d0;
+  margin: 3px 0;
+  transition: 0.3s;
+  border-radius: 2px;
+}
+
+.nav-toggle.active span:nth-child(1) {
+  transform: rotate(-45deg) translate(-5px, 6px);
+}
+
+.nav-toggle.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.nav-toggle.active span:nth-child(3) {
+  transform: rotate(45deg) translate(-5px, -6px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .header {
+    padding: 0;
+  }
+  
+  .nav {
+    padding: 1rem 1.5rem;
+    position: relative;
+  }
+  
+  .nav-brand {
+    flex: 1;
+    gap: 1rem;
+  }
+  
+  .brand-icon {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .prometheus-symbol {
+    width: 35px;
+    height: 45px;
+  }
+  
+  .brand-text h1 {
+    font-size: 1.5rem;
+  }
+  
+  .brand-subtitle {
+    font-size: 0.8rem;
+  }
+  
+  .philosophy-quote {
+    font-size: 0.7rem;
+  }
+  
+  .nav-toggle {
+    display: flex;
+  }
+  
+  .nav-menu {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(135deg, rgba(15, 15, 35, 0.98) 0%, rgba(25, 25, 45, 0.98) 100%);
+    backdrop-filter: blur(25px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    z-index: 1000;
+    padding: 2rem 1rem;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    box-shadow: inset 0 0 50px rgba(64, 224, 208, 0.1);
+  }
+  
+  .nav-menu.active {
+    left: 0;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+  
+  .nav-menu li {
+    width: 85%;
+    max-width: 280px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    transform: translateY(20px);
+    opacity: 0;
+    animation: slideInUp 0.5s ease forwards;
+  }
+  
+  .nav-menu.active li {
+    animation: slideInUp 0.5s ease forwards;
+  }
+  
+  .nav-menu li:nth-child(1) { animation-delay: 0.1s; }
+  .nav-menu li:nth-child(2) { animation-delay: 0.2s; }
+  .nav-menu li:nth-child(3) { animation-delay: 0.3s; }
+  .nav-menu li:nth-child(4) { animation-delay: 0.4s; }
+  
+  @keyframes slideInUp {
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  
+  .nav-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    width: 100%;
+    text-align: center;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(64, 224, 208, 0.2);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .nav-link:hover {
+    background: rgba(64, 224, 208, 0.15);
+    border-color: rgba(64, 224, 208, 0.4);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(64, 224, 208, 0.3);
+  }
+  
+  .nav-link:hover {
+    transform: translateY(-2px);
+  }
+
+  .header-compact .nav {
+    padding: 0.8rem 1.5rem;
+  }
+  .header-compact .brand-icon {
+    width: 40px;
+    height: 40px;
+  }
+  .header-compact .prometheus-symbol {
+    width: 25px;
+    height: 35px;
+  }
+  .header-compact .brand-text h1 {
+    font-size: 1.3rem;
+  }
+  .header-compact .brand-subtitle {
+    font-size: 0.7rem;
+  }
+  .header-compact .philosophy-quote {
+    font-size: 0.6rem;
+  }
+}
+
+/* Estilos específicos para tablets */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .nav-toggle {
+    display: flex;
+  }
+  
+  .nav-menu {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(135deg, rgba(15, 15, 35, 0.98) 0%, rgba(25, 25, 45, 0.98) 100%);
+    backdrop-filter: blur(25px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    z-index: 1000;
+    padding: 2rem 1rem;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    box-shadow: inset 0 0 50px rgba(64, 224, 208, 0.1);
+  }
+  
+  .nav-menu.active {
+    left: 0;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+  
+  .nav-menu li {
+    width: 70%;
+    max-width: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    transform: translateY(20px);
+    opacity: 0;
+    animation: slideInUp 0.5s ease forwards;
+  }
+  
+  .nav-menu.active li {
+    animation: slideInUp 0.5s ease forwards;
+  }
+  
+  .nav-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1.2rem 2rem;
+    font-size: 1.3rem;
+    font-weight: 600;
+    width: 100%;
+    text-align: center;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(64, 224, 208, 0.2);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .nav-link:hover {
+    background: rgba(64, 224, 208, 0.15);
+    border-color: rgba(64, 224, 208, 0.4);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(64, 224, 208, 0.3);
+  }
+}
+
+@media (max-width: 480px) {
+  .nav {
+    padding: 0.8rem 1rem;
+  }
+  
+  .nav-brand {
+    gap: 0.8rem;
+  }
+  
+  .brand-icon {
+    width: 45px;
+    height: 45px;
+  }
+  
+  .prometheus-symbol {
+    width: 30px;
+    height: 40px;
+  }
+  
+  .brand-text h1 {
+    font-size: 1.3rem;
+  }
+  
+  .brand-subtitle {
+    font-size: 0.7rem;
+  }
+  
+  .philosophy-quote {
+    font-size: 0.6rem;
+  }
+  
+  .nav-menu {
+    gap: 1.2rem;
+    padding: 1.5rem 1rem;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .nav-menu li {
+    width: 90%;
+    max-width: 260px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .nav-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
+    padding: 0.9rem 1.5rem;
+    text-align: center;
+  }
+}
+
+/* Scroll offset para secciones */
+section[id] {
+  scroll-margin-top: 100px;
+}

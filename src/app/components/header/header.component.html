@@ -1,0 +1,32 @@
+<header class="header" [class.header-compact]="isScrolled">
+  <nav class="nav">
+    <div class="nav-brand">
+      <div class="brand-icon">
+        <div class="prometheus-symbol">
+          <div class="torch"></div>
+          <div class="flame"></div>
+          <div class="sparks"></div>
+        </div>
+      </div>
+      <div class="brand-text">
+        <h1>Alan Lugo</h1>
+        <span class="brand-subtitle">Arquitecto Digital</span>
+        <div class="philosophy-quote">"Transformando ideas en experiencias"</div>
+      </div>
+    </div>
+    
+    <!-- Menú hamburguesa para móvil -->
+    <div class="nav-toggle" [class.active]="isMenuOpen" (click)="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    
+    <ul class="nav-menu" [class.active]="isMenuOpen">
+      <li><a href="#inicio" class="nav-link" (click)="closeMenu()">Inicio</a></li>
+      <li><a href="#servicios" class="nav-link" (click)="closeMenu()">Servicios</a></li>
+      <li><a href="#experiencia" class="nav-link" (click)="closeMenu()">Experiencia</a></li>
+      <li><a href="#contacto" class="nav-link" (click)="closeMenu()">Contacto</a></li>
+    </ul>
+  </nav>
+</header>
