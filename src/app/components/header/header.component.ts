@@ -16,12 +16,16 @@ export class HeaderComponent implements OnInit, OnDestroy {
 
   @HostListener('window:scroll', ['$event'])
   onWindowScroll() {
-    this.isScrolled = window.scrollY > this.scrollThreshold;
+    if (typeof window !== 'undefined') {
+      this.isScrolled = window.scrollY > this.scrollThreshold;
+    }
   }
 
   ngOnInit() {
-    // Inicializar el estado del scroll
-    this.isScrolled = window.scrollY > this.scrollThreshold;
+    // Inicializar el estado del scroll solo en el navegador
+    if (typeof window !== 'undefined') {
+      this.isScrolled = window.scrollY > this.scrollThreshold;
+    }
   }
 
   ngOnDestroy() {

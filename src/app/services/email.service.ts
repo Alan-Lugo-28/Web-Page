@@ -15,11 +15,21 @@ export interface ContactFormData {
 export class EmailService {
 
     constructor() {
-        // Inicializar EmailJS con las variables de entorno
-        emailjs.init(environment.emailjs.userId);
+        // Inicializar EmailJS solo en el navegador
+        if (typeof window !== 'undefined') {
+            emailjs.init(environment.emailjs.userId);
+        }
     }
 
     async sendContactEmail(formData: ContactFormData): Promise<{ success: boolean; message: string }> {
+        // Verificar que estamos en el navegador
+        if (typeof window === 'undefined') {
+            return {
+                success: false,
+                message: 'El servicio de email solo está disponible en el navegador.'
+            };
+        }
+
         try {
             const templateParams = {
                 from_name: formData.name,

@@ -4,11 +4,10 @@ import { FormsModule } from '@angular/forms';
 import { NavigationService } from '../../services/navigation.service';
 import { EmailService, ContactFormData } from '../../services/email.service';
 import { Subscription } from 'rxjs';
-import { RecaptchaModule } from 'ng-recaptcha';
 
 @Component({
   selector: 'app-home',
-  imports: [CommonModule, FormsModule, RecaptchaModule],
+  imports: [CommonModule, FormsModule],
   templateUrl: './home.component.html',
   styleUrl: './home.component.scss'
 })
@@ -80,12 +79,13 @@ export class HomeComponent implements OnInit, OnDestroy {
   async onSubmit() {
     if (this.isSubmitting) return;
 
-    if (!this.captchaToken) {
-      this.showMessage = true;
-      this.isSuccess = false;
-      this.submitMessage = 'Por favor, resuelve el captcha.';
-      return;
-    }
+    // Captcha temporalmente deshabilitado
+    // if (!this.captchaToken) {
+    //   this.showMessage = true;
+    //   this.isSuccess = false;
+    //   this.submitMessage = 'Por favor, resuelve el captcha.';
+    //   return;
+    // }
 
     // Validación básica
     if (!this.formData.name || !this.formData.email || !this.formData.message) {
@@ -158,12 +158,13 @@ export class HomeComponent implements OnInit, OnDestroy {
   /**
    * @param token - El token del captcha resuelto
    */
-  captchaToken: string | null = null;
+  // captchaToken: string | null = null;
 
   /**
+   * Captcha temporalmente deshabilitado por compatibilidad
    * @param token - El token del captcha resuelto
    */
-  onCaptchaResolved(token: string | null) {
-    this.captchaToken = token;
-  }
+  // onCaptchaResolved(token: string | null) {
+  //   this.captchaToken = token;
+  // }
 }
